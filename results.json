@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:03:35.862Z",
+  "updated": "2026-11-30T22:26:19.456Z",
   "competitions": {
     "BL1": {
       "teams": [
@@ -146,7 +146,7 @@
         {"id":564766,"utcDate":"2026-11-29T15:15:00Z","status":"FINISHED","homeTeam":{"id":560,"name":"RC Deportivo La Coruña","shortName":"Deportivo","tla":"DEP"},"awayTeam":{"id":81,"name":"FC Barcelona","shortName":"Barça","tla":"FCB"},"score":{"fullTime":{"home":1,"away":5}}},
         {"id":564758,"utcDate":"2026-11-29T17:30:00Z","status":"FINISHED","homeTeam":{"id":558,"name":"RC Celta de Vigo","shortName":"Celta","tla":"CEL"},"awayTeam":{"id":94,"name":"Villarreal CF","shortName":"Villarreal","tla":"VIL"},"score":{"fullTime":{"home":1,"away":2}}},
         {"id":564764,"utcDate":"2026-11-29T20:00:00Z","status":"FINISHED","homeTeam":{"id":92,"name":"Real Sociedad de Fútbol","shortName":"Real Sociedad","tla":"RSO"},"awayTeam":{"id":559,"name":"Sevilla FC","shortName":"Sevilla FC","tla":"SEV"},"score":{"fullTime":{"home":2,"away":4}}},
-        {"id":564763,"utcDate":"2026-11-30T20:00:00Z","status":"TIMED","homeTeam":{"id":80,"name":"RCD Espanyol de Barcelona","shortName":"Espanyol","tla":"ESP"},"awayTeam":{"id":82,"name":"Getafe CF","shortName":"Getafe","tla":"GET"},"score":{"fullTime":{"home":null,"away":null}}},
+        {"id":564763,"utcDate":"2026-11-30T20:00:00Z","status":"FINISHED","homeTeam":{"id":80,"name":"RCD Espanyol de Barcelona","shortName":"Espanyol","tla":"ESP"},"awayTeam":{"id":82,"name":"Getafe CF","shortName":"Getafe","tla":"GET"},"score":{"fullTime":{"home":0,"away":0}}},
         {"id":564855,"utcDate":"2026-12-02T18:00:00Z","status":"TIMED","homeTeam":{"id":92,"name":"Real Sociedad de Fútbol","shortName":"Real Sociedad","tla":"RSO"},"awayTeam":{"id":86,"name":"Real Madrid CF","shortName":"Real Madrid","tla":"RMA"},"score":{"fullTime":{"home":null,"away":null}}},
         {"id":564857,"utcDate":"2026-12-02T20:30:00Z","status":"TIMED","homeTeam":{"id":81,"name":"FC Barcelona","shortName":"Barça","tla":"FCB"},"awayTeam":{"id":78,"name":"Club Atlético de Madrid","shortName":"Atleti","tla":"ATL"},"score":{"fullTime":{"home":null,"away":null}}},
         {"id":564770,"utcDate":"2026-12-04T20:00:00Z","status":"TIMED","homeTeam":{"id":263,"name":"Deportivo Alavés","shortName":"Alavés","tla":"ALA"},"awayTeam":{"id":80,"name":"RCD Espanyol de Barcelona","shortName":"Espanyol","tla":"ESP"},"score":{"fullTime":{"home":null,"away":null}}},
@@ -269,8 +269,8 @@
         {"id":558509,"utcDate":"2026-11-29T14:00:00Z","status":"FINISHED","homeTeam":{"id":471,"name":"US Sassuolo Calcio","shortName":"Sassuolo","tla":"SAS"},"awayTeam":{"id":113,"name":"SSC Napoli","shortName":"Napoli","tla":"NAP"},"score":{"fullTime":{"home":0,"away":0}}},
         {"id":558512,"utcDate":"2026-11-29T17:00:00Z","status":"FINISHED","homeTeam":{"id":100,"name":"AS Roma","shortName":"Roma","tla":"ROM"},"awayTeam":{"id":5911,"name":"AC Monza","shortName":"Monza","tla":"MON"},"score":{"fullTime":{"home":4,"away":0}}},
         {"id":558511,"utcDate":"2026-11-29T19:45:00Z","status":"FINISHED","homeTeam":{"id":7397,"name":"Como 1907","shortName":"Como 1907","tla":"COM"},"awayTeam":{"id":109,"name":"Juventus FC","shortName":"Juventus","tla":"JUV"},"score":{"fullTime":{"home":3,"away":0}}},
-        {"id":558516,"utcDate":"2026-11-30T17:30:00Z","status":"TIMED","homeTeam":{"id":5890,"name":"US Lecce","shortName":"Lecce","tla":"USL"},"awayTeam":{"id":102,"name":"Atalanta BC","shortName":"Atalanta","tla":"ATA"},"score":{"fullTime":{"home":null,"away":null}}},
-        {"id":558510,"utcDate":"2026-11-30T19:45:00Z","status":"TIMED","homeTeam":{"id":104,"name":"Cagliari Calcio","shortName":"Cagliari","tla":"CAG"},"awayTeam":{"id":98,"name":"AC Milan","shortName":"Milan","tla":"MIL"},"score":{"fullTime":{"home":null,"away":null}}},
+        {"id":558516,"utcDate":"2026-11-30T17:30:00Z","status":"FINISHED","homeTeam":{"id":5890,"name":"US Lecce","shortName":"Lecce","tla":"USL"},"awayTeam":{"id":102,"name":"Atalanta BC","shortName":"Atalanta","tla":"ATA"},"score":{"fullTime":{"home":1,"away":2}}},
+        {"id":558510,"utcDate":"2026-11-30T19:45:00Z","status":"FINISHED","homeTeam":{"id":104,"name":"Cagliari Calcio","shortName":"Cagliari","tla":"CAG"},"awayTeam":{"id":98,"name":"AC Milan","shortName":"Milan","tla":"MIL"},"score":{"fullTime":{"home":0,"away":1}}},
         {"id":558502,"utcDate":"2026-12-04T19:45:00Z","status":"TIMED","homeTeam":{"id":103,"name":"Bologna FC 1909","shortName":"Bologna","tla":"BOL"},"awayTeam":{"id":100,"name":"AS Roma","shortName":"Roma","tla":"ROM"},"score":{"fullTime":{"home":null,"away":null}}},
         {"id":558507,"utcDate":"2026-12-05T14:00:00Z","status":"TIMED","homeTeam":{"id":5911,"name":"AC Monza","shortName":"Monza","tla":"MON"},"awayTeam":{"id":7397,"name":"Como 1907","shortName":"Como 1907","tla":"COM"},"score":{"fullTime":{"home":null,"away":null}}},
         {"id":558501,"utcDate":"2026-12-05T17:00:00Z","status":"TIMED","homeTeam":{"id":470,"name":"Frosinone Calcio","shortName":"Frosinone","tla":"FRO"},"awayTeam":{"id":108,"name":"FC Internazionale Milano","shortName":"Inter","tla":"INT"},"score":{"fullTime":{"home":null,"away":null}}},

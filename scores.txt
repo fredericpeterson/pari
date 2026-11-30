@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-11-30T08:03:35.862Z
+Scores mis à jour le 2026-11-30T22:26:19.456Z
 
 == Bundesliga (27 matchs) ==
 2026-11-20  Bayern 1-1 1. FC Köln  (terminé)
@@ -78,7 +78,7 @@ Scores mis à jour le 2026-11-30T08:03:35.862Z
 2026-11-29  Deportivo 1-5 Barça  (terminé)
 2026-11-29  Celta 1-2 Villarreal  (terminé)
 2026-11-29  Real Sociedad 2-4 Sevilla FC  (terminé)
-2026-11-30  Espanyol vs Getafe  (à venir)
+2026-11-30  Espanyol 0-0 Getafe  (terminé)
 2026-12-02  Real Sociedad vs Real Madrid  (à venir)
 2026-12-02  Barça vs Atleti  (à venir)
 2026-12-04  Alavés vs Espanyol  (à venir)
@@ -153,8 +153,8 @@ Scores mis à jour le 2026-11-30T08:03:35.862Z
 2026-11-29  Sassuolo 0-0 Napoli  (terminé)
 2026-11-29  Roma 4-0 Monza  (terminé)
 2026-11-29  Como 1907 3-0 Juventus  (terminé)
-2026-11-30  Lecce vs Atalanta  (à venir)
-2026-11-30  Cagliari vs Milan  (à venir)
+2026-11-30  Lecce 1-2 Atalanta  (terminé)
+2026-11-30  Cagliari 0-1 Milan  (terminé)
 2026-12-04  Bologna vs Roma  (à venir)
 2026-12-05  Monza vs Como 1907  (à venir)
 2026-12-05  Frosinone vs Inter  (à venir)
