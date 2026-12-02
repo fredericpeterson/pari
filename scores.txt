@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-12-01T15:56:56.137Z
+Scores mis à jour le 2026-12-02T15:04:35.453Z
 
 == Bundesliga (27 matchs) ==
 2026-11-20  Bayern 1-1 1. FC Köln  (terminé)
@@ -58,7 +58,7 @@ Scores mis à jour le 2026-12-01T15:56:56.137Z
 2026-12-06  Stade Rennais vs Brest  (à venir)
 2026-12-06  Marseille vs Nice  (à venir)
 
-== La Liga (32 matchs) ==
+== La Liga (33 matchs) ==
 2026-11-20  Athletic 0-1 Espanyol  (terminé)
 2026-11-21  Alavés 3-1 Deportivo  (terminé)
 2026-11-21  Rayo Vallecano 0-1 Valencia  (terminé)
@@ -91,6 +91,7 @@ Scores mis à jour le 2026-12-01T15:56:56.137Z
 2026-12-06  Getafe vs Valencia  (à venir)
 2026-12-06  Atleti vs Real Betis  (à venir)
 2026-12-07  Sevilla FC vs Málaga  (à venir)
+2026-12-09  Rayo Vallecano 0-0 Athletic  (à venir)
 
 == Premier League (40 matchs) ==
 2026-11-21  Man City 1-1 Fulham  (terminé)
@@ -113,7 +114,7 @@ Scores mis à jour le 2026-12-01T15:56:56.137Z
 2026-11-29  Sunderland 0-2 Tottenham  (terminé)
 2026-11-29  Crystal Palace 2-3 Hull City  (terminé)
 2026-11-29  Arsenal 2-2 Man City  (terminé)
-2026-12-01  Coventry City vs Ipswich Town  (à venir)
+2026-12-01  Coventry City 2-0 Ipswich Town  (terminé)
 2026-12-02  Liverpool vs Sunderland  (à venir)
 2026-12-02  Hull City vs Nottingham  (à venir)
 2026-12-02  Chelsea vs Crystal Palace  (à venir)
