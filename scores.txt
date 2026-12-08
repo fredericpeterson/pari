@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-12-07T13:07:45.122Z
+Scores mis à jour le 2026-12-08T04:18:24.775Z
 
 == Bundesliga (36 matchs) ==
 2026-11-20  Bayern 1-1 1. FC Köln  (terminé)
@@ -108,7 +108,7 @@ Scores mis à jour le 2026-12-07T13:07:45.122Z
 2026-12-06  Athletic 1-1 Real Madrid  (terminé)
 2026-12-06  Getafe 0-3 Valencia  (terminé)
 2026-12-06  Atleti 5-6 Real Betis  (terminé)
-2026-12-07  Sevilla FC vs Málaga  (à venir)
+2026-12-07  Sevilla FC 6-1 Málaga  (terminé)
 2026-12-09  Rayo Vallecano 0-0 Athletic  (à venir)
 2026-12-11  Elche vs Sevilla FC  (à venir)
 2026-12-12  Levante vs Alavés  (à venir)
@@ -202,8 +202,8 @@ Scores mis à jour le 2026-12-07T13:07:45.122Z
 2026-12-06  Lazio 2-2 Atalanta  (terminé)
 2026-12-06  Juventus 4-0 Udinese  (terminé)
 2026-12-06  Milan 1-0 Parma  (terminé)
-2026-12-07  Venezia FC vs Sassuolo  (à venir)
-2026-12-07  Fiorentina vs Cagliari  (à venir)
+2026-12-07  Venezia FC 2-1 Sassuolo  (terminé)
+2026-12-07  Fiorentina 3-1 Cagliari  (terminé)
 2026-12-11  Udinese vs Frosinone  (à venir)
 2026-12-12  Cagliari vs Venezia FC  (à venir)
 2026-12-12  Lecce vs Sassuolo  (à venir)
