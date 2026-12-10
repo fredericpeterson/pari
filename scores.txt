@@ -1,7 +1,6 @@
-Scores mis à jour le 2026-12-09T20:43:19.409Z
+Scores mis à jour le 2026-12-10T09:29:12.372Z
 
-== Bundesliga (36 matchs) ==
-2026-11-20  Bayern 1-1 1. FC Köln  (terminé)
+== Bundesliga (35 matchs) ==
 2026-11-21  Leverkusen 4-0 SC Paderborn  (terminé)
 2026-11-21  Union Berlin 1-5 RB Leipzig  (terminé)
 2026-11-21  Elversberg 0-1 Freiburg  (terminé)
@@ -38,8 +37,7 @@ Scores mis à jour le 2026-12-09T20:43:19.409Z
 2026-12-13  Hoffenheim vs Bayern  (à venir)
 2026-12-13  Bremen vs Leverkusen  (à venir)
 
-== Ligue 1 (36 matchs) ==
-2026-11-20  Troyes 3-1 Le Havre  (terminé)
+== Ligue 1 (35 matchs) ==
 2026-11-21  Nice 2-3 PSG  (terminé)
 2026-11-21  Monaco 1-1 Auxerre  (terminé)
 2026-11-21  RC Lens 1-1 Toulouse  (terminé)
@@ -76,8 +74,7 @@ Scores mis à jour le 2026-12-09T20:43:19.409Z
 2026-12-13  Stade Rennais vs Monaco  (à venir)
 2026-12-13  Olympique Lyon vs Marseille  (à venir)
 
-== La Liga (43 matchs) ==
-2026-11-20  Athletic 0-1 Espanyol  (terminé)
+== La Liga (42 matchs) ==
 2026-11-21  Alavés 3-1 Deportivo  (terminé)
 2026-11-21  Rayo Vallecano 0-1 Valencia  (terminé)
 2026-11-21  Sevilla FC 1-1 Real Betis  (terminé)
