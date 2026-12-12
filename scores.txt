@@ -1,8 +1,6 @@
-Scores mis à jour le 2026-12-11T23:18:42.031Z
+Scores mis à jour le 2026-12-12T14:42:33.157Z
 
-== Bundesliga (30 matchs) ==
-2026-11-22  Augsburg 3-1 Mainz  (terminé)
-2026-11-22  Bremen 4-0 HSV  (terminé)
+== Bundesliga (33 matchs) ==
 2026-11-27  Bremen 3-3 M'gladbach  (terminé)
 2026-11-28  1. FC Köln 5-0 Elversberg  (terminé)
 2026-11-28  Mainz 2-1 Union Berlin  (terminé)
@@ -21,21 +19,23 @@ Scores mis à jour le 2026-12-11T23:18:42.031Z
 2026-12-05  Frankfurt 2-1 Bremen  (terminé)
 2026-12-06  Schalke 0-1 Dortmund  (terminé)
 2026-12-06  Elversberg 5-2 Stuttgart  (terminé)
-2026-12-11  HSV 1-3 Schalke  (terminé)
-2026-12-12  SC Paderborn vs Elversberg  (à venir)
-2026-12-12  Stuttgart vs Union Berlin  (à venir)
-2026-12-12  Dortmund vs Augsburg  (à venir)
-2026-12-12  1. FC Köln vs RB Leipzig  (à venir)
+2026-12-11  HSV vs Schalke  (à venir)
+2026-12-12  SC Paderborn 0-0 Elversberg  (en cours)
+2026-12-12  Stuttgart 0-0 Union Berlin  (en cours)
+2026-12-12  Dortmund 0-0 Augsburg  (en cours)
+2026-12-12  1. FC Köln 1-0 RB Leipzig  (en cours)
 2026-12-12  M'gladbach vs Frankfurt  (à venir)
 2026-12-13  Mainz vs Freiburg  (à venir)
 2026-12-13  Hoffenheim vs Bayern  (à venir)
 2026-12-13  Bremen vs Leverkusen  (à venir)
 2026-12-18  Bayern vs Bremen  (à venir)
+2026-12-19  Elversberg vs HSV  (à venir)
+2026-12-19  Leverkusen vs Frankfurt  (à venir)
+2026-12-19  Mainz vs 1. FC Köln  (à venir)
+2026-12-19  Augsburg vs SC Paderborn  (à venir)
+2026-12-19  RB Leipzig vs Dortmund  (à venir)
 
-== Ligue 1 (30 matchs) ==
-2026-11-22  Paris FC 4-0 Angers SCO  (terminé)
-2026-11-22  Lorient 1-1 Stade Rennais  (terminé)
-2026-11-22  Marseille 2-3 Le Mans  (terminé)
+== Ligue 1 (27 matchs) ==
 2026-11-27  Brest 1-0 Paris FC  (terminé)
 2026-11-28  Angers SCO 2-5 RC Lens  (terminé)
 2026-11-28  Le Mans 2-1 Lille  (terminé)
@@ -54,7 +54,7 @@ Scores mis à jour le 2026-12-11T23:18:42.031Z
 2026-12-06  Troyes 1-2 Olympique Lyon  (terminé)
 2026-12-06  Stade Rennais 4-3 Brest  (terminé)
 2026-12-06  Marseille 1-0 Nice  (terminé)
-2026-12-11  Auxerre 1-1 Toulouse  (terminé)
+2026-12-11  Auxerre vs Toulouse  (à venir)
 2026-12-12  PSG vs Paris FC  (à venir)
 2026-12-12  Nice vs RC Lens  (à venir)
 2026-12-12  Angers SCO vs Strasbourg  (à venir)
@@ -65,10 +65,6 @@ Scores mis à jour le 2026-12-11T23:18:42.031Z
 2026-12-13  Olympique Lyon vs Marseille  (à venir)
 
 == La Liga (38 matchs) ==
-2026-11-22  Barça 3-2 Villarreal  (terminé)
-2026-11-22  Santander 3-2 Real Sociedad  (terminé)
-2026-11-22  Osasuna 1-0 Málaga  (terminé)
-2026-11-22  Getafe 0-3 Atleti  (terminé)
 2026-11-23  Levante 1-1 Elche  (terminé)
 2026-11-27  Levante 1-3 Santander  (terminé)
 2026-11-28  Real Betis 0-1 Rayo Vallecano  (terminé)
@@ -93,8 +89,8 @@ Scores mis à jour le 2026-12-11T23:18:42.031Z
 2026-12-06  Atleti 5-6 Real Betis  (terminé)
 2026-12-07  Sevilla FC 6-1 Málaga  (terminé)
 2026-12-09  Rayo Vallecano 0-5 Athletic  (terminé)
-2026-12-11  Elche 0-0 Sevilla FC  (terminé)
-2026-12-12  Levante vs Alavés  (à venir)
+2026-12-11  Elche vs Sevilla FC  (à venir)
+2026-12-12  Levante 3-2 Alavés  (en cours)
 2026-12-12  Villarreal vs Rayo Vallecano  (à venir)
 2026-12-12  Málaga vs Barça  (à venir)
 2026-12-12  Real Betis vs Santander  (à venir)
@@ -103,10 +99,12 @@ Scores mis à jour le 2026-12-11T23:18:42.031Z
 2026-12-13  Real Sociedad vs Getafe  (à venir)
 2026-12-13  Real Madrid vs Osasuna  (à venir)
 2026-12-14  Espanyol vs Celta  (à venir)
+2026-12-19  Sevilla FC vs Santander  (à venir)
+2026-12-19  Valencia vs Espanyol  (à venir)
+2026-12-19  Osasuna vs Villarreal  (à venir)
+2026-12-19  Barça vs Real Sociedad  (à venir)
 
-== Premier League (43 matchs) ==
-2026-11-22  Hull City 2-0 Brighton Hove  (terminé)
-2026-11-22  Liverpool 4-0 Man United  (terminé)
+== Premier League (46 matchs) ==
 2026-11-23  Brentford 4-0 Everton  (terminé)
 2026-11-27  Nottingham 3-2 Chelsea  (terminé)
 2026-11-28  Leeds United 3-0 Coventry City  (terminé)
@@ -148,13 +146,13 @@ Scores mis à jour le 2026-12-11T23:18:42.031Z
 2026-12-13  Coventry City vs Aston Villa  (à venir)
 2026-12-13  Crystal Palace vs Man United  (à venir)
 2026-12-14  Hull City vs Tottenham  (à venir)
+2026-12-19  Brentford vs Newcastle  (à venir)
+2026-12-19  Leeds United vs Fulham  (à venir)
+2026-12-19  Man City vs Hull City  (à venir)
+2026-12-19  Bournemouth vs Coventry City  (à venir)
+2026-12-19  Liverpool vs Tottenham  (à venir)
 
-== Serie A (38 matchs) ==
-2026-11-22  Juventus 4-0 Venezia FC  (terminé)
-2026-11-22  Bologna 1-1 Udinese  (terminé)
-2026-11-22  Sassuolo 0-2 Genoa  (terminé)
-2026-11-22  Milan 5-1 Frosinone  (terminé)
-2026-11-22  Atalanta 4-4 Inter  (terminé)
+== Serie A (36 matchs) ==
 2026-11-23  Monza 3-0 Fiorentina  (terminé)
 2026-11-27  Venezia FC 0-0 Bologna  (terminé)
 2026-11-28  Frosinone 3-0 Parma  (terminé)
@@ -176,8 +174,8 @@ Scores mis à jour le 2026-12-11T23:18:42.031Z
 2026-12-06  Milan 1-0 Parma  (terminé)
 2026-12-07  Venezia FC 2-1 Sassuolo  (terminé)
 2026-12-07  Fiorentina 3-1 Cagliari  (terminé)
-2026-12-11  Udinese 2-3 Frosinone  (terminé)
-2026-12-12  Cagliari vs Venezia FC  (à venir)
+2026-12-11  Udinese vs Frosinone  (à venir)
+2026-12-12  Cagliari 0-0 Venezia FC  (en cours)
 2026-12-12  Lecce vs Sassuolo  (à venir)
 2026-12-12  Como 1907 vs Bologna  (à venir)
 2026-12-13  Lazio vs Roma  (à venir)
@@ -188,3 +186,6 @@ Scores mis à jour le 2026-12-11T23:18:42.031Z
 2026-12-14  Juventus vs Monza  (à venir)
 2026-12-18  Frosinone vs Lazio  (à venir)
 2026-12-18  Lecce vs Inter  (à venir)
+2026-12-19  Sassuolo vs Parma  (à venir)
+2026-12-19  Milan vs Como 1907  (à venir)
+2026-12-19  Roma vs Juventus  (à venir)
