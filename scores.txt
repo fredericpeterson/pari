@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-12-15T11:58:27.209Z
+Scores mis à jour le 2026-12-16T05:53:03.306Z
 
 == Bundesliga (36 matchs) ==
 2026-11-27  Bremen 3-3 M'gladbach  (terminé)
@@ -100,7 +100,7 @@ Scores mis à jour le 2026-12-15T11:58:27.209Z
 2026-12-13  Deportivo 1-1 Athletic  (terminé)
 2026-12-13  Real Sociedad 2-0 Getafe  (terminé)
 2026-12-13  Real Madrid 5-0 Osasuna  (terminé)
-2026-12-14  Espanyol vs Celta  (à venir)
+2026-12-14  Espanyol 1-1 Celta  (terminé)
 2026-12-19  Sevilla FC vs Santander  (à venir)
 2026-12-19  Valencia vs Espanyol  (à venir)
 2026-12-19  Osasuna vs Villarreal  (à venir)
@@ -152,7 +152,7 @@ Scores mis à jour le 2026-12-15T11:58:27.209Z
 2026-12-13  Arsenal 4-1 Bournemouth  (terminé)
 2026-12-13  Coventry City 0-6 Aston Villa  (terminé)
 2026-12-13  Crystal Palace 2-1 Man United  (terminé)
-2026-12-14  Hull City vs Tottenham  (à venir)
+2026-12-14  Hull City 2-0 Tottenham  (terminé)
 2026-12-19  Brentford vs Newcastle  (à venir)
 2026-12-19  Leeds United vs Fulham  (à venir)
 2026-12-19  Man City vs Hull City  (à venir)
