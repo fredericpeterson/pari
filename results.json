@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:58:30.658Z",
+  "updated": "2026-12-17T05:42:36.194Z",
   "competitions": {
     "BL1": {
       "teams": [
@@ -23,7 +23,6 @@
         {"id":10,"name":"VfB Stuttgart","shortName":"Stuttgart","tla":"VFB"}
       ],
       "matches": [
-        {"id":565869,"utcDate":"2026-11-27T19:30:00Z","status":"FINISHED","homeTeam":{"id":12,"name":"SV Werder Bremen","shortName":"Bremen","tla":"SVW"},"awayTeam":{"id":18,"name":"Borussia Mönchengladbach","shortName":"M'gladbach","tla":"BMG"},"score":{"fullTime":{"home":3,"away":3}}},
         {"id":565866,"utcDate":"2026-11-28T14:30:00Z","status":"FINISHED","homeTeam":{"id":1,"name":"1. FC Köln","shortName":"1. FC Köln","tla":"KOE"},"awayTeam":{"id":719,"name":"SV 07 Elversberg","shortName":"Elversberg","tla":"ELV"},"score":{"fullTime":{"home":5,"away":0}}},
         {"id":565867,"utcDate":"2026-11-28T14:30:00Z","status":"FINISHED","homeTeam":{"id":15,"name":"1. FSV Mainz 05","shortName":"Mainz","tla":"M05"},"awayTeam":{"id":28,"name":"1. FC Union Berlin","shortName":"Union Berlin","tla":"UNB"},"score":{"fullTime":{"home":2,"away":1}}},
         {"id":565868,"utcDate":"2026-11-28T14:30:00Z","status":"FINISHED","homeTeam":{"id":29,"name":"SC Paderborn 07","shortName":"SC Paderborn","tla":"SCP"},"awayTeam":{"id":6,"name":"FC Schalke 04","shortName":"Schalke","tla":"S04"},"score":{"fullTime":{"home":8,"away":1}}},
@@ -83,7 +82,6 @@
         {"id":511,"name":"Toulouse FC","shortName":"Toulouse","tla":"TOU"}
       ],
       "matches": [
-        {"id":559616,"utcDate":"2026-11-27T19:45:00Z","status":"FINISHED","homeTeam":{"id":512,"name":"Stade Brestois 29","shortName":"Brest","tla":"BRE"},"awayTeam":{"id":1045,"name":"Paris FC","shortName":"Paris FC","tla":"PFC"},"score":{"fullTime":{"home":1,"away":0}}},
         {"id":559612,"utcDate":"2026-11-28T16:15:00Z","status":"FINISHED","homeTeam":{"id":532,"name":"Angers SCO","shortName":"Angers SCO","tla":"ANG"},"awayTeam":{"id":546,"name":"Racing Club de Lens","shortName":"RC Lens","tla":"RCL"},"score":{"fullTime":{"home":2,"away":5}}},
         {"id":559617,"utcDate":"2026-11-28T19:45:00Z","status":"FINISHED","homeTeam":{"id":535,"name":"Le Mans FC","shortName":"Le Mans","tla":"LMF"},"awayTeam":{"id":521,"name":"Lille OSC","shortName":"Lille","tla":"LIL"},"score":{"fullTime":{"home":2,"away":1}}},
         {"id":559620,"utcDate":"2026-11-28T19:45:00Z","status":"FINISHED","homeTeam":{"id":522,"name":"OGC Nice","shortName":"Nice","tla":"NIC"},"awayTeam":{"id":531,"name":"ES Troyes AC","shortName":"Troyes","tla":"ETR"},"score":{"fullTime":{"home":4,"away":1}}},
@@ -136,7 +134,6 @@
         {"id":94,"name":"Villarreal CF","shortName":"Villarreal","tla":"VIL"}
       ],
       "matches": [
-        {"id":564765,"utcDate":"2026-11-27T20:00:00Z","status":"FINISHED","homeTeam":{"id":88,"name":"Levante UD","shortName":"Levante","tla":"LEV"},"awayTeam":{"id":5335,"name":"Real Racing Club de Santander","shortName":"Santander","tla":"SAN"},"score":{"fullTime":{"home":1,"away":3}}},
         {"id":564760,"utcDate":"2026-11-28T13:00:00Z","status":"FINISHED","homeTeam":{"id":90,"name":"Real Betis Balompié","shortName":"Real Betis","tla":"BET"},"awayTeam":{"id":87,"name":"Rayo Vallecano de Madrid","shortName":"Rayo Vallecano","tla":"RAY"},"score":{"fullTime":{"home":0,"away":1}}},
         {"id":564767,"utcDate":"2026-11-28T15:15:00Z","status":"FINISHED","homeTeam":{"id":84,"name":"Málaga CF","shortName":"Málaga","tla":"MAL"},"awayTeam":{"id":77,"name":"Athletic Club","shortName":"Athletic","tla":"ATH"},"score":{"fullTime":{"home":3,"away":4}}},
         {"id":564759,"utcDate":"2026-11-28T17:30:00Z","status":"FINISHED","homeTeam":{"id":285,"name":"Elche CF","shortName":"Elche","tla":"ELC"},"awayTeam":{"id":78,"name":"Club Atlético de Madrid","shortName":"Atleti","tla":"ATL"},"score":{"fullTime":{"home":2,"away":3}}},
@@ -205,7 +202,6 @@
         {"id":73,"name":"Tottenham Hotspur FC","shortName":"Tottenham","tla":"TOT"}
       ],
       "matches": [
-        {"id":560658,"utcDate":"2026-11-27T20:00:00Z","status":"FINISHED","homeTeam":{"id":351,"name":"Nottingham Forest FC","shortName":"Nottingham","tla":"NOT"},"awayTeam":{"id":61,"name":"Chelsea FC","shortName":"Chelsea","tla":"CHE"},"score":{"fullTime":{"home":3,"away":2}}},
         {"id":560652,"utcDate":"2026-11-28T15:00:00Z","status":"FINISHED","homeTeam":{"id":341,"name":"Leeds United FC","shortName":"Leeds United","tla":"LEE"},"awayTeam":{"id":1076,"name":"Coventry City FC","shortName":"Coventry City","tla":"COV"},"score":{"fullTime":{"home":3,"away":0}}},
         {"id":560655,"utcDate":"2026-11-28T15:00:00Z","status":"FINISHED","homeTeam":{"id":66,"name":"Manchester United FC","shortName":"Man United","tla":"MUN"},"awayTeam":{"id":402,"name":"Brentford FC","shortName":"Brentford","tla":"BRE"},"score":{"fullTime":{"home":0,"away":4}}},
         {"id":560653,"utcDate":"2026-11-28T17:30:00Z","status":"FINISHED","homeTeam":{"id":349,"name":"Ipswich Town FC","shortName":"Ipswich Town","tla":"IPS"},"awayTeam":{"id":58,"name":"Aston Villa FC","shortName":"Aston Villa","tla":"AVL"},"score":{"fullTime":{"home":2,"away":2}}},
@@ -281,7 +277,6 @@
         {"id":454,"name":"Venezia FC","shortName":"Venezia FC","tla":"VEN"}
       ],
       "matches": [
-        {"id":558515,"utcDate":"2026-11-27T19:45:00Z","status":"FINISHED","homeTeam":{"id":454,"name":"Venezia FC","shortName":"Venezia FC","tla":"VEN"},"awayTeam":{"id":103,"name":"Bologna FC 1909","shortName":"Bologna","tla":"BOL"},"score":{"fullTime":{"home":0,"away":0}}},
         {"id":558513,"utcDate":"2026-11-28T14:00:00Z","status":"FINISHED","homeTeam":{"id":470,"name":"Frosinone Calcio","shortName":"Frosinone","tla":"FRO"},"awayTeam":{"id":112,"name":"Parma Calcio 1913","shortName":"Parma","tla":"PAR"},"score":{"fullTime":{"home":3,"away":0}}},
         {"id":558514,"utcDate":"2026-11-28T17:00:00Z","status":"FINISHED","homeTeam":{"id":586,"name":"Torino FC","shortName":"Torino","tla":"TOR"},"awayTeam":{"id":110,"name":"SS Lazio","shortName":"Lazio","tla":"LAZ"},"score":{"fullTime":{"home":1,"away":2}}},
         {"id":558518,"utcDate":"2026-11-28T19:45:00Z","status":"FINISHED","homeTeam":{"id":108,"name":"FC Internazionale Milano","shortName":"Inter","tla":"INT"},"awayTeam":{"id":107,"name":"Genoa CFC","shortName":"Genoa","tla":"GEN"},"score":{"fullTime":{"home":4,"away":0}}},
