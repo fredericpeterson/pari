@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-12-21T14:58:46.824Z
+Scores mis à jour le 2026-12-21T22:33:55.140Z
 
 == Bundesliga (27 matchs) ==
 2026-12-04  Bayern 1-0 SC Paderborn  (terminé)
@@ -82,7 +82,7 @@ Scores mis à jour le 2026-12-21T14:58:46.824Z
 2026-12-20  Getafe 1-0 Levante  (terminé)
 2026-12-20  Alavés 2-0 Elche  (terminé)
 2026-12-20  Deportivo 0-3 Real Madrid  (terminé)
-2026-12-21  Athletic vs Real Betis  (à venir)
+2026-12-21  Athletic 2-1 Real Betis  (terminé)
 
 == Premier League (49 matchs) ==
 2026-12-02  Liverpool 2-1 Sunderland  (terminé)
@@ -123,7 +123,7 @@ Scores mis à jour le 2026-12-21T14:58:46.824Z
 2026-12-20  Nottingham 2-1 Everton  (terminé)
 2026-12-20  Sunderland 2-2 Crystal Palace  (terminé)
 2026-12-20  Arsenal 3-2 Man United  (terminé)
-2026-12-21  Chelsea vs Aston Villa  (à venir)
+2026-12-21  Chelsea 0-2 Aston Villa  (terminé)
 2026-12-26  Aston Villa vs Leeds United  (à venir)
 2026-12-26  Everton vs Sunderland  (à venir)
 2026-12-26  Fulham vs Brighton Hove  (à venir)

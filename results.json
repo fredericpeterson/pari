@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:58:46.824Z",
+  "updated": "2026-12-21T22:33:55.140Z",
   "competitions": {
     "BL1": {
       "teams": [
@@ -150,7 +150,7 @@
         {"id":564789,"utcDate":"2026-12-20T17:30:00Z","status":"FINISHED","homeTeam":{"id":82,"name":"Getafe CF","shortName":"Getafe","tla":"GET"},"awayTeam":{"id":88,"name":"Levante UD","shortName":"Levante","tla":"LEV"},"score":{"fullTime":{"home":1,"away":0}}},
         {"id":564790,"utcDate":"2026-12-20T17:30:00Z","status":"FINISHED","homeTeam":{"id":263,"name":"Deportivo Alavés","shortName":"Alavés","tla":"ALA"},"awayTeam":{"id":285,"name":"Elche CF","shortName":"Elche","tla":"ELC"},"score":{"fullTime":{"home":2,"away":0}}},
         {"id":564796,"utcDate":"2026-12-20T20:00:00Z","status":"FINISHED","homeTeam":{"id":560,"name":"RC Deportivo La Coruña","shortName":"Deportivo","tla":"DEP"},"awayTeam":{"id":86,"name":"Real Madrid CF","shortName":"Real Madrid","tla":"RMA"},"score":{"fullTime":{"home":0,"away":3}}},
-        {"id":564788,"utcDate":"2026-12-21T20:00:00Z","status":"TIMED","homeTeam":{"id":77,"name":"Athletic Club","shortName":"Athletic","tla":"ATH"},"awayTeam":{"id":90,"name":"Real Betis Balompié","shortName":"Real Betis","tla":"BET"},"score":{"fullTime":{"home":null,"away":null}}}
+        {"id":564788,"utcDate":"2026-12-21T20:00:00Z","status":"FINISHED","homeTeam":{"id":77,"name":"Athletic Club","shortName":"Athletic","tla":"ATH"},"awayTeam":{"id":90,"name":"Real Betis Balompié","shortName":"Real Betis","tla":"BET"},"score":{"fullTime":{"home":2,"away":1}}}
       ]
     },
     "PL": {
@@ -215,7 +215,7 @@
         {"id":560694,"utcDate":"2026-12-20T14:00:00Z","status":"FINISHED","homeTeam":{"id":351,"name":"Nottingham Forest FC","shortName":"Nottingham","tla":"NOT"},"awayTeam":{"id":62,"name":"Everton FC","shortName":"Everton","tla":"EVE"},"score":{"fullTime":{"home":2,"away":1}}},
         {"id":560697,"utcDate":"2026-12-20T14:00:00Z","status":"FINISHED","homeTeam":{"id":71,"name":"Sunderland AFC","shortName":"Sunderland","tla":"SUN"},"awayTeam":{"id":354,"name":"Crystal Palace FC","shortName":"Crystal Palace","tla":"CRY"},"score":{"fullTime":{"home":2,"away":2}}},
         {"id":560699,"utcDate":"2026-12-20T16:30:00Z","status":"FINISHED","homeTeam":{"id":57,"name":"Arsenal FC","shortName":"Arsenal","tla":"ARS"},"awayTeam":{"id":66,"name":"Manchester United FC","shortName":"Man United","tla":"MUN"},"score":{"fullTime":{"home":3,"away":2}}},
-        {"id":560701,"utcDate":"2026-12-21T20:00:00Z","status":"TIMED","homeTeam":{"id":61,"name":"Chelsea FC","shortName":"Chelsea","tla":"CHE"},"awayTeam":{"id":58,"name":"Aston Villa FC","shortName":"Aston Villa","tla":"AVL"},"score":{"fullTime":{"home":null,"away":null}}},
+        {"id":560701,"utcDate":"2026-12-21T20:00:00Z","status":"FINISHED","homeTeam":{"id":61,"name":"Chelsea FC","shortName":"Chelsea","tla":"CHE"},"awayTeam":{"id":58,"name":"Aston Villa FC","shortName":"Aston Villa","tla":"AVL"},"score":{"fullTime":{"home":0,"away":2}}},
         {"id":560702,"utcDate":"2026-12-26T12:30:00Z","status":"TIMED","homeTeam":{"id":58,"name":"Aston Villa FC","shortName":"Aston Villa","tla":"AVL"},"awayTeam":{"id":341,"name":"Leeds United FC","shortName":"Leeds United","tla":"LEE"},"score":{"fullTime":{"home":null,"away":null}}},
         {"id":560705,"utcDate":"2026-12-26T15:00:00Z","status":"TIMED","homeTeam":{"id":62,"name":"Everton FC","shortName":"Everton","tla":"EVE"},"awayTeam":{"id":71,"name":"Sunderland AFC","shortName":"Sunderland","tla":"SUN"},"score":{"fullTime":{"home":null,"away":null}}},
         {"id":560708,"utcDate":"2026-12-26T15:00:00Z","status":"TIMED","homeTeam":{"id":63,"name":"Fulham FC","shortName":"Fulham","tla":"FUL"},"awayTeam":{"id":397,"name":"Brighton & Hove Albion FC","shortName":"Brighton Hove","tla":"BHA"},"score":{"fullTime":{"home":null,"away":null}}},
