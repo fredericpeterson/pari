@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-12-20T21:29:28.855Z
+Scores mis à jour le 2026-12-21T05:24:57.491Z
 
 == Bundesliga (27 matchs) ==
 2026-12-04  Bayern 1-0 SC Paderborn  (terminé)
@@ -25,9 +25,9 @@ Scores mis à jour le 2026-12-20T21:29:28.855Z
 2026-12-19  Mainz 2-2 1. FC Köln  (terminé)
 2026-12-19  Augsburg 3-2 SC Paderborn  (terminé)
 2026-12-19  RB Leipzig 2-0 Dortmund  (terminé)
-2026-12-20  Freiburg vs Stuttgart  (à venir)
-2026-12-20  Union Berlin vs Hoffenheim  (à venir)
-2026-12-20  Schalke vs M'gladbach  (à venir)
+2026-12-20  Freiburg 2-1 Stuttgart  (terminé)
+2026-12-20  Union Berlin 1-5 Hoffenheim  (terminé)
+2026-12-20  Schalke 2-1 M'gladbach  (terminé)
 
 == Ligue 1 (18 matchs) ==
 2026-12-04  Toulouse 0-2 PSG  (terminé)
@@ -81,11 +81,10 @@ Scores mis à jour le 2026-12-20T21:29:28.855Z
 2026-12-20  Celta 0-2 Atleti  (terminé)
 2026-12-20  Getafe 1-0 Levante  (terminé)
 2026-12-20  Alavés 2-0 Elche  (terminé)
-2026-12-20  Deportivo 0-2 Real Madrid  (en cours)
+2026-12-20  Deportivo 0-3 Real Madrid  (terminé)
 2026-12-21  Athletic vs Real Betis  (à venir)
 
-== Premier League (50 matchs) ==
-2026-12-01  Coventry City 2-0 Ipswich Town  (terminé)
+== Premier League (49 matchs) ==
 2026-12-02  Liverpool 2-1 Sunderland  (terminé)
 2026-12-02  Hull City 1-1 Nottingham  (terminé)
 2026-12-02  Chelsea 2-1 Crystal Palace  (terminé)
@@ -166,4 +165,4 @@ Scores mis à jour le 2026-12-20T21:29:28.855Z
 2026-12-20  Torino 1-0 Cagliari  (terminé)
 2026-12-20  Venezia FC 1-2 Monza  (terminé)
 2026-12-20  Genoa 0-2 Udinese  (terminé)
-2026-12-20  Atalanta 2-2 Napoli  (en cours)
+2026-12-20  Atalanta 2-2 Napoli  (terminé)
