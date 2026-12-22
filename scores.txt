@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-12-21T22:33:55.140Z
+Scores mis à jour le 2026-12-22T06:37:19.610Z
 
 == Bundesliga (27 matchs) ==
 2026-12-04  Bayern 1-0 SC Paderborn  (terminé)
@@ -49,9 +49,7 @@ Scores mis à jour le 2026-12-21T22:33:55.140Z
 2026-12-13  Stade Rennais 4-2 Monaco  (terminé)
 2026-12-13  Olympique Lyon 1-2 Marseille  (terminé)
 
-== La Liga (33 matchs) ==
-2026-12-02  Real Sociedad 0-4 Real Madrid  (terminé)
-2026-12-02  Barça 2-1 Atleti  (terminé)
+== La Liga (31 matchs) ==
 2026-12-04  Alavés 2-2 Espanyol  (terminé)
 2026-12-05  Santander 1-2 Deportivo  (terminé)
 2026-12-05  Rayo Vallecano 2-1 Levante  (terminé)
@@ -84,15 +82,7 @@ Scores mis à jour le 2026-12-21T22:33:55.140Z
 2026-12-20  Deportivo 0-3 Real Madrid  (terminé)
 2026-12-21  Athletic 2-1 Real Betis  (terminé)
 
-== Premier League (49 matchs) ==
-2026-12-02  Liverpool 2-1 Sunderland  (terminé)
-2026-12-02  Hull City 1-1 Nottingham  (terminé)
-2026-12-02  Chelsea 2-1 Crystal Palace  (terminé)
-2026-12-02  Man City 2-0 Leeds United  (terminé)
-2026-12-02  Aston Villa 2-1 Everton  (terminé)
-2026-12-02  Brentford 1-1 Arsenal  (terminé)
-2026-12-02  Newcastle 2-1 Man United  (terminé)
-2026-12-02  Bournemouth 0-0 Brighton Hove  (terminé)
+== Premier League (44 matchs) ==
 2026-12-03  Tottenham 1-1 Fulham  (terminé)
 2026-12-05  Chelsea 3-0 Liverpool  (terminé)
 2026-12-05  Leeds United 2-1 Ipswich Town  (terminé)
@@ -134,6 +124,9 @@ Scores mis à jour le 2026-12-21T22:33:55.140Z
 2026-12-27  Coventry City vs Chelsea  (à venir)
 2026-12-27  Man United vs Nottingham  (à venir)
 2026-12-27  Crystal Palace vs Arsenal  (à venir)
+2026-12-29  Hull City vs Leeds United  (à venir)
+2026-12-29  Tottenham vs Brighton Hove  (à venir)
+2026-12-29  Everton vs Man City  (à venir)
 
 == Serie A (30 matchs) ==
 2026-12-04  Bologna 1-0 Roma  (terminé)
