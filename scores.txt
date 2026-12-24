@@ -1,7 +1,6 @@
-Scores mis à jour le 2026-12-23T20:37:34.074Z
+Scores mis à jour le 2026-12-24T01:23:17.629Z
 
-== Bundesliga (27 matchs) ==
-2026-12-04  Bayern 1-0 SC Paderborn  (terminé)
+== Bundesliga (26 matchs) ==
 2026-12-05  Union Berlin 1-2 HSV  (terminé)
 2026-12-05  Leverkusen 3-1 M'gladbach  (terminé)
 2026-12-05  RB Leipzig 1-3 Mainz  (terminé)
@@ -29,8 +28,7 @@ Scores mis à jour le 2026-12-23T20:37:34.074Z
 2026-12-20  Union Berlin 1-5 Hoffenheim  (terminé)
 2026-12-20  Schalke 2-1 M'gladbach  (terminé)
 
-== Ligue 1 (18 matchs) ==
-2026-12-04  Toulouse 0-2 PSG  (terminé)
+== Ligue 1 (17 matchs) ==
 2026-12-05  Lille 1-1 Auxerre  (terminé)
 2026-12-05  Monaco 2-1 Angers SCO  (terminé)
 2026-12-05  RC Lens 0-1 Le Havre  (terminé)
@@ -49,8 +47,7 @@ Scores mis à jour le 2026-12-23T20:37:34.074Z
 2026-12-13  Stade Rennais 4-2 Monaco  (terminé)
 2026-12-13  Olympique Lyon 1-2 Marseille  (terminé)
 
-== La Liga (31 matchs) ==
-2026-12-04  Alavés 2-2 Espanyol  (terminé)
+== La Liga (30 matchs) ==
 2026-12-05  Santander 1-2 Deportivo  (terminé)
 2026-12-05  Rayo Vallecano 2-1 Levante  (terminé)
 2026-12-05  Villarreal 3-1 Real Sociedad  (terminé)
@@ -134,8 +131,7 @@ Scores mis à jour le 2026-12-23T20:37:34.074Z
 2026-12-30  Aston Villa vs Liverpool  (à venir)
 2026-12-30  Ipswich Town vs Chelsea  (à venir)
 
-== Serie A (30 matchs) ==
-2026-12-04  Bologna 1-0 Roma  (terminé)
+== Serie A (29 matchs) ==
 2026-12-05  Monza 2-0 Como 1907  (terminé)
 2026-12-05  Frosinone 4-4 Inter  (terminé)
 2026-12-05  Napoli 0-1 Lecce  (terminé)
