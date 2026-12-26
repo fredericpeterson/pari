@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:37:56.653Z",
+  "updated": "2026-12-26T21:42:57.677Z",
   "competitions": {
     "BL1": {
       "teams": [
@@ -182,8 +182,8 @@
         {"id":560708,"utcDate":"2026-12-26T15:00:00Z","status":"FINISHED","homeTeam":{"id":63,"name":"Fulham FC","shortName":"Fulham","tla":"FUL"},"awayTeam":{"id":397,"name":"Brighton & Hove Albion FC","shortName":"Brighton Hove","tla":"BHA"},"score":{"fullTime":{"home":0,"away":4}}},
         {"id":560709,"utcDate":"2026-12-26T15:00:00Z","status":"FINISHED","homeTeam":{"id":73,"name":"Tottenham Hotspur FC","shortName":"Tottenham","tla":"TOT"},"awayTeam":{"id":1044,"name":"AFC Bournemouth","shortName":"Bournemouth","tla":"BOU"},"score":{"fullTime":{"home":1,"away":0}}},
         {"id":560711,"utcDate":"2026-12-26T15:00:00Z","status":"FINISHED","homeTeam":{"id":349,"name":"Ipswich Town FC","shortName":"Ipswich Town","tla":"IPS"},"awayTeam":{"id":402,"name":"Brentford FC","shortName":"Brentford","tla":"BRE"},"score":{"fullTime":{"home":0,"away":0}}},
-        {"id":560710,"utcDate":"2026-12-26T17:30:00Z","status":"IN_PLAY","homeTeam":{"id":322,"name":"Hull City AFC","shortName":"Hull City","tla":"HUL"},"awayTeam":{"id":64,"name":"Liverpool FC","shortName":"Liverpool","tla":"LIV"},"score":{"fullTime":{"home":0,"away":0}}},
-        {"id":560707,"utcDate":"2026-12-26T20:00:00Z","status":"TIMED","homeTeam":{"id":67,"name":"Newcastle United FC","shortName":"Newcastle","tla":"NEW"},"awayTeam":{"id":65,"name":"Manchester City FC","shortName":"Man City","tla":"MCI"},"score":{"fullTime":{"home":null,"away":null}}},
+        {"id":560710,"utcDate":"2026-12-26T17:30:00Z","status":"FINISHED","homeTeam":{"id":322,"name":"Hull City AFC","shortName":"Hull City","tla":"HUL"},"awayTeam":{"id":64,"name":"Liverpool FC","shortName":"Liverpool","tla":"LIV"},"score":{"fullTime":{"home":1,"away":1}}},
+        {"id":560707,"utcDate":"2026-12-26T20:00:00Z","status":"IN_PLAY","homeTeam":{"id":67,"name":"Newcastle United FC","shortName":"Newcastle","tla":"NEW"},"awayTeam":{"id":65,"name":"Manchester City FC","shortName":"Man City","tla":"MCI"},"score":{"fullTime":{"home":1,"away":2}}},
         {"id":560706,"utcDate":"2026-12-27T14:00:00Z","status":"TIMED","homeTeam":{"id":1076,"name":"Coventry City FC","shortName":"Coventry City","tla":"COV"},"awayTeam":{"id":61,"name":"Chelsea FC","shortName":"Chelsea","tla":"CHE"},"score":{"fullTime":{"home":null,"away":null}}},
         {"id":560703,"utcDate":"2026-12-27T16:30:00Z","status":"TIMED","homeTeam":{"id":66,"name":"Manchester United FC","shortName":"Man United","tla":"MUN"},"awayTeam":{"id":351,"name":"Nottingham Forest FC","shortName":"Nottingham","tla":"NOT"},"score":{"fullTime":{"home":null,"away":null}}},
         {"id":560704,"utcDate":"2026-12-27T19:00:00Z","status":"TIMED","homeTeam":{"id":354,"name":"Crystal Palace FC","shortName":"Crystal Palace","tla":"CRY"},"awayTeam":{"id":57,"name":"Arsenal FC","shortName":"Arsenal","tla":"ARS"},"score":{"fullTime":{"home":null,"away":null}}},
