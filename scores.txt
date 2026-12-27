@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-12-26T21:42:57.677Z
+Scores mis à jour le 2026-12-27T05:33:52.711Z
 
 == Bundesliga (18 matchs) ==
 2026-12-11  HSV 1-3 Schalke  (terminé)
@@ -20,7 +20,7 @@ Scores mis à jour le 2026-12-26T21:42:57.677Z
 2026-12-20  Union Berlin 1-5 Hoffenheim  (terminé)
 2026-12-20  Schalke 2-1 M'gladbach  (terminé)
 
-== Ligue 1 (14 matchs) ==
+== Ligue 1 (18 matchs) ==
 2026-12-11  Auxerre 1-1 Toulouse  (terminé)
 2026-12-12  PSG 2-0 Paris FC  (terminé)
 2026-12-12  Nice 1-2 RC Lens  (terminé)
@@ -35,9 +35,12 @@ Scores mis à jour le 2026-12-26T21:42:57.677Z
 2027-01-02  Toulouse vs Angers SCO  (à venir)
 2027-01-02  Monaco vs Nice  (à venir)
 2027-01-02  Lorient vs Auxerre  (à venir)
+2027-01-03  Le Mans vs Olympique Lyon  (à venir)
+2027-01-03  Paris FC vs Le Havre  (à venir)
+2027-01-03  Lille vs Strasbourg  (à venir)
+2027-01-03  RC Lens vs PSG  (à venir)
 
-== La Liga (26 matchs) ==
-2026-12-07  Sevilla FC 6-1 Málaga  (terminé)
+== La Liga (30 matchs) ==
 2026-12-09  Rayo Vallecano 0-5 Athletic  (terminé)
 2026-12-11  Elche 0-0 Sevilla FC  (terminé)
 2026-12-12  Levante 3-3 Alavés  (terminé)
@@ -63,8 +66,13 @@ Scores mis à jour le 2026-12-26T21:42:57.677Z
 2027-01-02  Levante vs Valencia  (à venir)
 2027-01-02  Real Sociedad vs Osasuna  (à venir)
 2027-01-02  Espanyol vs Barça  (à venir)
+2027-01-03  Villarreal vs Sevilla FC  (à venir)
+2027-01-03  Real Madrid vs Getafe  (à venir)
+2027-01-03  Santander vs Athletic  (à venir)
+2027-01-03  Málaga vs Elche  (à venir)
+2027-01-03  Celta vs Deportivo  (à venir)
 
-== Premier League (48 matchs) ==
+== Premier League (50 matchs) ==
 2026-12-12  Ipswich Town 0-3 Newcastle  (terminé)
 2026-12-12  Liverpool 0-0 Leeds United  (terminé)
 2026-12-12  Fulham 0-2 Brentford  (terminé)
@@ -91,7 +99,7 @@ Scores mis à jour le 2026-12-26T21:42:57.677Z
 2026-12-26  Tottenham 1-0 Bournemouth  (terminé)
 2026-12-26  Ipswich Town 0-0 Brentford  (terminé)
 2026-12-26  Hull City 1-1 Liverpool  (terminé)
-2026-12-26  Newcastle 1-2 Man City  (en cours)
+2026-12-26  Newcastle 1-2 Man City  (terminé)
 2026-12-27  Coventry City vs Chelsea  (à venir)
 2026-12-27  Man United vs Nottingham  (à venir)
 2026-12-27  Crystal Palace vs Arsenal  (à venir)
@@ -113,10 +121,10 @@ Scores mis à jour le 2026-12-26T21:42:57.677Z
 2027-01-02  Liverpool vs Coventry City  (à venir)
 2027-01-02  Nottingham vs Fulham  (à venir)
 2027-01-02  Bournemouth vs Aston Villa  (à venir)
+2027-01-03  Chelsea vs Newcastle  (à venir)
+2027-01-03  Man City vs Tottenham  (à venir)
 
-== Serie A (27 matchs) ==
-2026-12-07  Venezia FC 2-1 Sassuolo  (terminé)
-2026-12-07  Fiorentina 3-1 Cagliari  (terminé)
+== Serie A (30 matchs) ==
 2026-12-11  Udinese 2-3 Frosinone  (terminé)
 2026-12-12  Cagliari 0-0 Venezia FC  (terminé)
 2026-12-12  Lecce 0-1 Sassuolo  (terminé)
@@ -142,3 +150,8 @@ Scores mis à jour le 2026-12-26T21:42:57.677Z
 2027-01-02  Fiorentina vs Lazio  (à venir)
 2027-01-02  Roma vs Frosinone  (à venir)
 2027-01-02  Monza vs Milan  (à venir)
+2027-01-03  Inter vs Sassuolo  (à venir)
+2027-01-03  Udinese vs Atalanta  (à venir)
+2027-01-03  Como 1907 vs Lecce  (à venir)
+2027-01-03  Parma vs Napoli  (à venir)
+2027-01-03  Bologna vs Juventus  (à venir)
