@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-12-29T23:29:14.208Z
+Scores mis à jour le 2026-12-30T06:06:39.849Z
 
 == Bundesliga (18 matchs) ==
 2026-12-11  HSV 1-3 Schalke  (terminé)
@@ -72,7 +72,7 @@ Scores mis à jour le 2026-12-29T23:29:14.208Z
 2027-01-03  Celta vs Deportivo  (à venir)
 2027-01-04  Real Betis vs Alavés  (à venir)
 
-== Premier League (55 matchs) ==
+== Premier League (59 matchs) ==
 2026-12-12  Ipswich Town 0-3 Newcastle  (terminé)
 2026-12-12  Liverpool 0-0 Leeds United  (terminé)
 2026-12-12  Fulham 0-2 Brentford  (terminé)
@@ -128,8 +128,12 @@ Scores mis à jour le 2026-12-29T23:29:14.208Z
 2027-01-05  Nottingham vs Hull City  (à venir)
 2027-01-05  Everton vs Aston Villa  (à venir)
 2027-01-05  Sunderland vs Liverpool  (à venir)
+2027-01-06  Fulham vs Tottenham  (à venir)
+2027-01-06  Crystal Palace vs Chelsea  (à venir)
+2027-01-06  Ipswich Town vs Coventry City  (à venir)
+2027-01-06  Leeds United vs Man City  (à venir)
 
-== Serie A (33 matchs) ==
+== Serie A (38 matchs) ==
 2026-12-11  Udinese 2-3 Frosinone  (terminé)
 2026-12-12  Cagliari 0-0 Venezia FC  (terminé)
 2026-12-12  Lecce 0-1 Sassuolo  (terminé)
@@ -163,3 +167,8 @@ Scores mis à jour le 2026-12-29T23:29:14.208Z
 2027-01-05  Genoa vs Monza  (à venir)
 2027-01-05  Venezia FC vs Roma  (à venir)
 2027-01-05  Milan vs Fiorentina  (à venir)
+2027-01-06  Juventus vs Torino  (à venir)
+2027-01-06  Frosinone vs Bologna  (à venir)
+2027-01-06  Lecce vs Parma  (à venir)
+2027-01-06  Atalanta vs Como 1907  (à venir)
+2027-01-06  Lazio vs Inter  (à venir)
