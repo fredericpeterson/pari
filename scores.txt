@@ -1,4 +1,4 @@
-Scores mis à jour le 2026-12-30T14:08:05.445Z
+Scores mis à jour le 2026-12-30T21:16:36.189Z
 
 == Bundesliga (18 matchs) ==
 2026-12-11  HSV 1-3 Schalke  (terminé)
@@ -106,13 +106,13 @@ Scores mis à jour le 2026-12-30T14:08:05.445Z
 2026-12-29  Hull City 0-5 Leeds United  (terminé)
 2026-12-29  Tottenham 1-1 Brighton Hove  (terminé)
 2026-12-29  Everton 0-0 Man City  (terminé)
-2026-12-30  Fulham vs Arsenal  (à venir)
-2026-12-30  Coventry City vs Brentford  (à venir)
-2026-12-30  Newcastle vs Nottingham  (à venir)
-2026-12-30  Man United vs Sunderland  (à venir)
-2026-12-30  Crystal Palace vs Bournemouth  (à venir)
-2026-12-30  Aston Villa vs Liverpool  (à venir)
-2026-12-30  Ipswich Town vs Chelsea  (à venir)
+2026-12-30  Fulham 1-2 Arsenal  (en cours)
+2026-12-30  Coventry City 1-2 Brentford  (en cours)
+2026-12-30  Newcastle 2-2 Nottingham  (en cours)
+2026-12-30  Man United 2-0 Sunderland  (en cours)
+2026-12-30  Crystal Palace 0-1 Bournemouth  (en cours)
+2026-12-30  Aston Villa 2-1 Liverpool  (en cours)
+2026-12-30  Ipswich Town 0-1 Chelsea  (en cours)
 2027-01-01  Leeds United vs Everton  (à venir)
 2027-01-02  Brighton Hove vs Man United  (à venir)
 2027-01-02  Brentford vs Crystal Palace  (à venir)
