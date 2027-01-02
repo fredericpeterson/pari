@@ -1,9 +1,6 @@
-Scores mis à jour le 2027-01-01T23:30:19.215Z
+Scores mis à jour le 2027-01-02T05:57:07.352Z
 
-== Bundesliga (13 matchs) ==
-2026-12-13  Mainz 1-4 Freiburg  (terminé)
-2026-12-13  Hoffenheim 3-1 Bayern  (terminé)
-2026-12-13  Bremen 0-3 Leverkusen  (terminé)
+== Bundesliga (16 matchs) ==
 2026-12-18  Bayern 2-0 Bremen  (terminé)
 2026-12-19  Elversberg 1-1 HSV  (terminé)
 2026-12-19  Leverkusen 4-1 Frankfurt  (terminé)
@@ -14,11 +11,14 @@ Scores mis à jour le 2027-01-01T23:30:19.215Z
 2026-12-20  Union Berlin 1-5 Hoffenheim  (terminé)
 2026-12-20  Schalke 2-1 M'gladbach  (terminé)
 2027-01-08  Dortmund vs Mainz  (à venir)
+2027-01-09  Stuttgart vs Augsburg  (à venir)
+2027-01-09  1. FC Köln vs Freiburg  (à venir)
+2027-01-09  Frankfurt vs Schalke  (à venir)
+2027-01-09  Hoffenheim vs Elversberg  (à venir)
+2027-01-09  SC Paderborn vs RB Leipzig  (à venir)
+2027-01-09  M'gladbach vs Bayern  (à venir)
 
-== Ligue 1 (12 matchs) ==
-2026-12-13  Lorient 2-0 Lille  (terminé)
-2026-12-13  Stade Rennais 4-2 Monaco  (terminé)
-2026-12-13  Olympique Lyon 1-2 Marseille  (terminé)
+== Ligue 1 (9 matchs) ==
 2027-01-02  Brest vs Marseille  (à venir)
 2027-01-02  Troyes vs Stade Rennais  (à venir)
 2027-01-02  Toulouse vs Angers SCO  (à venir)
@@ -29,11 +29,7 @@ Scores mis à jour le 2027-01-01T23:30:19.215Z
 2027-01-03  Lille vs Strasbourg  (à venir)
 2027-01-03  RC Lens vs PSG  (à venir)
 
-== La Liga (26 matchs) ==
-2026-12-13  Atleti 2-2 Valencia  (terminé)
-2026-12-13  Deportivo 1-1 Athletic  (terminé)
-2026-12-13  Real Sociedad 2-0 Getafe  (terminé)
-2026-12-13  Real Madrid 5-0 Osasuna  (terminé)
+== La Liga (25 matchs) ==
 2026-12-14  Espanyol 1-1 Celta  (terminé)
 2026-12-19  Sevilla FC 4-0 Santander  (terminé)
 2026-12-19  Valencia 0-2 Espanyol  (terminé)
@@ -56,13 +52,11 @@ Scores mis à jour le 2027-01-01T23:30:19.215Z
 2027-01-03  Celta vs Deportivo  (à venir)
 2027-01-04  Real Betis vs Alavés  (à venir)
 2027-01-08  Elche vs Getafe  (à venir)
+2027-01-09  Atleti vs Santander  (à venir)
+2027-01-09  Deportivo vs Rayo Vallecano  (à venir)
+2027-01-09  Real Madrid vs Levante  (à venir)
 
-== Premier League (56 matchs) ==
-2026-12-13  Sunderland 2-2 Nottingham  (terminé)
-2026-12-13  Brighton Hove 2-1 Everton  (terminé)
-2026-12-13  Arsenal 4-1 Bournemouth  (terminé)
-2026-12-13  Coventry City 0-6 Aston Villa  (terminé)
-2026-12-13  Crystal Palace 2-1 Man United  (terminé)
+== Premier League (51 matchs) ==
 2026-12-14  Hull City 2-0 Tottenham  (terminé)
 2026-12-19  Brentford 1-4 Newcastle  (terminé)
 2026-12-19  Leeds United 3-0 Fulham  (terminé)
@@ -94,7 +88,7 @@ Scores mis à jour le 2027-01-01T23:30:19.215Z
 2026-12-30  Crystal Palace 0-2 Bournemouth  (terminé)
 2026-12-30  Aston Villa 2-5 Liverpool  (terminé)
 2026-12-30  Ipswich Town 0-4 Chelsea  (terminé)
-2027-01-01  Leeds United vs Everton  (à venir)
+2027-01-01  Leeds United 3-1 Everton  (terminé)
 2027-01-02  Brighton Hove vs Man United  (à venir)
 2027-01-02  Brentford vs Crystal Palace  (à venir)
 2027-01-02  Arsenal vs Ipswich Town  (à venir)
@@ -115,11 +109,7 @@ Scores mis à jour le 2027-01-01T23:30:19.215Z
 2027-01-06  Leeds United vs Man City  (à venir)
 2027-01-07  Man United vs Newcastle  (à venir)
 
-== Serie A (36 matchs) ==
-2026-12-13  Lazio 2-1 Roma  (terminé)
-2026-12-13  Inter 3-3 Torino  (terminé)
-2026-12-13  Parma 1-0 Fiorentina  (terminé)
-2026-12-13  Napoli 1-1 Milan  (terminé)
+== Serie A (35 matchs) ==
 2026-12-14  Atalanta 3-0 Genoa  (terminé)
 2026-12-14  Juventus 1-2 Monza  (terminé)
 2026-12-18  Frosinone 2-6 Lazio  (terminé)
@@ -152,3 +142,6 @@ Scores mis à jour le 2027-01-01T23:30:19.215Z
 2027-01-06  Lazio vs Inter  (à venir)
 2027-01-07  Sassuolo vs Udinese  (à venir)
 2027-01-07  Napoli vs Cagliari  (à venir)
+2027-01-09  Monza vs Frosinone  (à venir)
+2027-01-09  Roma vs Milan  (à venir)
+2027-01-09  Bologna vs Genoa  (à venir)
