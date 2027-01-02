@@ -1,4 +1,4 @@
-Scores mis à jour le 2027-01-02T05:57:07.352Z
+Scores mis à jour le 2027-01-02T13:31:22.952Z
 
 == Bundesliga (16 matchs) ==
 2026-12-18  Bayern 2-0 Bremen  (terminé)
@@ -41,7 +41,7 @@ Scores mis à jour le 2027-01-02T05:57:07.352Z
 2026-12-20  Alavés 2-0 Elche  (terminé)
 2026-12-20  Deportivo 0-3 Real Madrid  (terminé)
 2026-12-21  Athletic 2-1 Real Betis  (terminé)
-2027-01-02  Rayo Vallecano vs Atleti  (à venir)
+2027-01-02  Rayo Vallecano 0-1 Atleti  (en cours)
 2027-01-02  Levante vs Valencia  (à venir)
 2027-01-02  Real Sociedad vs Osasuna  (à venir)
 2027-01-02  Espanyol vs Barça  (à venir)
@@ -89,7 +89,7 @@ Scores mis à jour le 2027-01-02T05:57:07.352Z
 2026-12-30  Aston Villa 2-5 Liverpool  (terminé)
 2026-12-30  Ipswich Town 0-4 Chelsea  (terminé)
 2027-01-01  Leeds United 3-1 Everton  (terminé)
-2027-01-02  Brighton Hove vs Man United  (à venir)
+2027-01-02  Brighton Hove 1-0 Man United  (en cours)
 2027-01-02  Brentford vs Crystal Palace  (à venir)
 2027-01-02  Arsenal vs Ipswich Town  (à venir)
 2027-01-02  Sunderland vs Hull City  (à venir)
@@ -122,7 +122,7 @@ Scores mis à jour le 2027-01-02T05:57:07.352Z
 2026-12-20  Venezia FC 1-2 Monza  (terminé)
 2026-12-20  Genoa 0-2 Udinese  (terminé)
 2026-12-20  Atalanta 2-2 Napoli  (terminé)
-2027-01-02  Cagliari vs Genoa  (à venir)
+2027-01-02  Cagliari 2-1 Genoa  (terminé)
 2027-01-02  Torino vs Venezia FC  (à venir)
 2027-01-02  Fiorentina vs Lazio  (à venir)
 2027-01-02  Roma vs Frosinone  (à venir)
